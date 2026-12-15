@@ -81,7 +81,7 @@
 # Examples:
 #  ./install.sh
 #  ./install.sh --percona-version 8.0
-#  ./install.sh --tidesdb-version v10.2.1 --percona-version Percona-Server-8.4.11-11
+#  ./install.sh --tidesdb-version v10.3.0 --percona-version Percona-Server-8.4.11-11
 #  ./install.sh --tidesdb-prefix /opt/tidesdb --percona-prefix /opt/percona
 #  ./install.sh --skip-deps --skip-tidesdb
 #  ./install.sh --pgo          # Full PGO build (instrument -> train -> optimize)
@@ -155,7 +155,7 @@ _fetch_url() {
 # to whatever is newest: a TideSQL release stores data in one library's on-disk format, and the
 # pairing is part of what the version means -- see VERSIONING.md.  --tidesdb-version overrides it
 # for trying a different library, and the plugin's CMake still refuses a different major.
-TIDESDB_PINNED_VERSION="v10.2.1"
+TIDESDB_PINNED_VERSION="v10.3.0"
 
 get_latest_tidesdb_version() {
     local version
