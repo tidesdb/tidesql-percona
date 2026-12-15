@@ -12,7 +12,7 @@ reachable through ordinary SQL. Switching a table from InnoDB to TidesDB is a ch
 nothing more.
 
 This is the TideSQL for Percona Server version 2.x manual, covering Percona Server 8.0, 8.4 and
-9.7. It is the storage engine for TidesDB v10.2.1, and the companion to the
+9.7. It is the storage engine for TidesDB v10.3.0, and the companion to the
 [TidesDB library manual](/preface). It tracks the 2.x line as a whole, so a minor or patch release
 extends this manual rather than starting a separate one. Where this book says "the library" it means TidesDB, and
 where it needs to explain a storage behavior in depth it points at the library manual rather than
